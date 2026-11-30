@@ -110,7 +110,7 @@ If California law applies to our handling of your information, this section give
 
 **We do not sell or share your personal information** (as "sell" and "share" are defined in California law). We have no actual knowledge that we sell or share the personal information of anyone under 16. We do not use or disclose sensitive personal information for purposes that would require a right to limit.
 
-**Your rights.** You may ask us to tell you what personal information we hold about you, to delete it, to correct it, and you have the right not to be treated differently for using these rights. Use **Settings > Delete my data** in the app, or contact us at omernacar.lab@gmail.com. If you use an authorized agent, we may ask for proof that you authorized them. Because we hold no name or email for you, we may need to ask you to use the in-app deletion to verify the request, and we will tell you what we can and cannot do. You can also contact us about any of these requests by mail at <POSTAL_ADDRESS_IF_REQUIRED>.
+**Your rights.** You may ask us to tell you what personal information we hold about you, to delete it, to correct it, and you have the right not to be treated differently for using these rights. Use **Settings > Delete my data** in the app, or contact us at omernacar.lab@gmail.com. If you use an authorized agent, we may ask for proof that you authorized them. Because we hold no name or email for you, we may need to ask you to use the in-app deletion to verify the request, and we will tell you what we can and cannot do.
 
 ## 10. Children
 
